@@ -1,0 +1,25 @@
+ecommerce/
+├── index.php
+├── product.php
+├── category.php
+├── login.php
+├── register.php
+├── admin/
+│   ├── dashboard.php
+│   ├── products.php
+│   ├── categories.php
+│   └── ads.php
+├── includes/
+│   ├── db.php
+│   ├── functions.php
+│   ├── header.php
+│   └── footer.php
+├── uploads/
+│   ├── products/
+│   └── ads/
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+└── assets/
+    └── images/
